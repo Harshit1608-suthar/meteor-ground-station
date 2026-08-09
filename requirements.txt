@@ -1,0 +1,8 @@
+numpy
+matplotlib
+Pillow
+skyfield
+requests
+jupyter
+scipy
+pandas
