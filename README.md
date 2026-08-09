@@ -14,7 +14,7 @@
 | Phase | Status |
 |-------|--------|
 | Phase 0 — Python Libraries | ✅ Complete |
-| Phase 1 — Theory + Setup | 🔄 In Progress |
+| Phase 1 — Theory + Setup |  ✅ Complete |
 | Phase 2 — First Reception | ⏳ Pending |
 | Phase 3 — Processing Pipeline | ⏳ Pending |
 | Phase 4 — Automation | ⏳ Pending |
